@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medical Care Hospital - Contact Administration</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f8fb;
+            color:#333;
+        }
+
+        header{
+            background:#0d6efd;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        header h1{
+            margin-bottom:10px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            text-decoration:underline;
+        }
+
+        .container{
+            width:90%;
+            margin:30px auto;
+        }
+
+        section{
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#0d6efd;
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        .contact-box{
+            display:flex;
+            justify-content:space-between;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        .contact-info,
+        .contact-form{
+            flex:1;
+            min-width:300px;
+        }
+
+        .contact-info h3,
+        .contact-form h3{
+            color:#0d6efd;
+            margin-bottom:15px;
+        }
+
+        .contact-info p{
+            margin-bottom:15px;
+            line-height:1.6;
+        }
+
+        label{
+            display:block;
+            margin-top:15px;
+            margin-bottom:5px;
+            font-weight:bold;
+        }
+
+        input,
+        select,
+        textarea{
+            width:100%;
+            padding:10px;
+            border:1px solid #ccc;
+            border-radius:5px;
+            font-size:15px;
+        }
+
+        textarea{
+            resize:vertical;
+        }
+
+        button{
+            margin-top:20px;
+            background:#0d6efd;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:5px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#084298;
+        }
+
+        footer{
+            background:#0d6efd;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:30px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>MEDICAL CARE HOSPITAL</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="contact.html">Contact</a>
+        <a href="appointment.html">Appointment</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+</header>
+
+<div class="container">
+
+<section>
+
+    <h2>Contact Hospital Administration</h2>
+
+    <div class="contact-box">
+
+        <div class="contact-info">
+
+            <h3>Administration Office</h3>
+
+            <p>
+                <strong>Office Address:</strong><br>
+                Medical Care Hospital<br>
+                123 Health Street,<br>
+                Chennai - 600001
+            </p>
+
+            <p>
+                <strong>Reception Number:</strong><br>
+                +91 9876543210
+            </p>
+
+            <p>
+                <strong>Email:</strong><br>
+                admin@medicalcarehospital.com
+            </p>
+
+            <p>
+                <strong>Office Hours:</strong><br>
+                Monday - Saturday<br>
+                9:00 AM - 6:00 PM
+            </p>
+
+            <p>
+                <strong>Administration Services:</strong><br>
+                • General Enquiries<br>
+                • Appointment Assistance<br>
+                • Billing Support<br>
+                • Feedback & Suggestions<br>
+                • Hospital Information
+            </p>
+
+        </div>
+
+        <div class="contact-form">
+
+            <h3>Send Your Query</h3>
+
+            <form>
+
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name">
+
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email">
+
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter your phone number">
+
+                <label>Subject</label>
+                <select>
+                    <option>Select Subject</option>
+                    <option>General Enquiry</option>
+                    <option>Appointment Support</option>
+                    <option>Billing Support</option>
+                    <option>Feedback / Complaint</option>
+                    <option>Hospital Information</option>
+                </select>
+
+                <label>Message</label>
+                <textarea rows="5" placeholder="Type your message here..."></textarea>
+
+                <button type="submit">Submit Request</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+</div>
+
+<footer>
+
+    <p>&copy; 2026 Medical Care Hospital. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>

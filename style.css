@@ -1,0 +1,284 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f8fb;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+
+header{
+    background:#2563eb;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.15);
+}
+
+header h1{
+    margin-bottom:10px;
+    font-size:34px;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#bfdbfe;
+}
+
+/* Container */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+/* Sections */
+
+section{
+    background:white;
+    padding:30px;
+    margin-bottom:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+h2{
+    color:#2563eb;
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+h3{
+    color:#1d4ed8;
+    margin-bottom:10px;
+}
+
+p{
+    color:#555;
+    margin-bottom:15px;
+}
+
+/* Buttons */
+
+button,
+input[type=submit],
+input[type=reset]{
+
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+button:hover,
+input[type=submit]:hover,
+input[type=reset]:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* Cards */
+
+.card{
+
+    background:#eff6ff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/* Flex */
+
+.row{
+
+    display:flex;
+    justify-content:space-between;
+    gap:25px;
+    flex-wrap:wrap;
+
+}
+
+.col{
+
+    flex:1;
+    min-width:280px;
+
+}
+
+/* Forms */
+
+input,
+select,
+textarea{
+
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+
+}
+
+textarea{
+
+    resize:vertical;
+
+}
+
+input[type=radio],
+input[type=checkbox]{
+
+    width:auto;
+
+}
+
+/* Tables */
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+th{
+
+    background:#2563eb;
+    color:white;
+
+}
+
+th,
+td{
+
+    border:1px solid #ddd;
+    padding:15px;
+    text-align:center;
+
+}
+
+tr:nth-child(even){
+
+    background:#f8fafc;
+
+}
+
+tr:hover{
+
+    background:#eff6ff;
+
+}
+
+/* Images */
+
+img{
+
+    max-width:100%;
+    border-radius:12px;
+
+}
+
+/* Doctor Cards */
+
+.doctor-card{
+
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+
+}
+
+.doctor-card img{
+
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    margin-bottom:15px;
+
+}
+
+.doctor-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* Login */
+
+.login-box{
+
+    width:400px;
+    margin:60px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+/* Contact */
+
+.contact-box{
+
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+    flex-wrap:wrap;
+
+}
+
+.contact-info,
+.contact-form{
+
+    flex:1;
+    min-width:300px;
+
+}
+
+/* Footer */
+
+footer{
+
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:40px;
+
+}

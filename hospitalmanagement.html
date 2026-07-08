@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medical Care Hospital</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f8fb;
+            color:#333;
+            line-height:1.6;
+        }
+
+        h1,h2,h3{
+            color:#0d6efd;
+            margin-bottom:15px;
+        }
+
+        header{
+            background:#0d6efd;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        header h1{
+            color:white;
+            margin-bottom:10px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:10px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            text-decoration:underline;
+        }
+
+        section{
+            background:white;
+            width:90%;
+            margin:30px auto;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        img{
+            max-width:100%;
+            border-radius:8px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:15px;
+        }
+
+        table,th,td{
+            border:1px solid #ccc;
+        }
+
+        th{
+            background:#0d6efd;
+            color:white;
+        }
+
+        th,td{
+            padding:10px;
+            text-align:center;
+        }
+
+        input,select,textarea{
+            width:100%;
+            padding:8px;
+            border:1px solid #ccc;
+            border-radius:5px;
+        }
+
+        textarea{
+            resize:vertical;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"]{
+            width:auto;
+        }
+
+        input[type="submit"],
+        input[type="reset"],
+        button{
+            background:#0d6efd;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:5px;
+            cursor:pointer;
+            margin:5px;
+        }
+
+        input[type="submit"]:hover,
+        input[type="reset"]:hover,
+        button:hover{
+            background:#084298;
+        }
+
+        footer{
+            background:#0d6efd;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:30px;
+        }
+
+        .login-box{
+            width:350px;
+            margin:30px auto;
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 3px 10px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+
+        hr{
+            border:none;
+            height:1px;
+            background:#ddd;
+            margin:20px 0;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="login-box">
+
+    <h2>Patient Login</h2>
+
+    <form>
+        <label>Username:</label><br>
+        <input type="text" name="username"><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password"><br><br>
+
+        <input type="submit" value="Login">
+        <input type="reset" value="Clear">
+    </form>
+
+</div>
+
+<header>
+
+    <h1>MEDICAL CARE</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#contact">Contact</a>
+        <a href="#appointment">Appointment</a>
+    </nav>
+
+</header>
+
+<section id="home">
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSsfF5jnwdNeBSGAmtg2Wmss8P6_smxHP3yO8QNS28kw&s=10"
+         alt="Hospital"
+         width="1500"
+         height="500">
+
+    <h2>Welcome to MEDICAL CARE</h2>
+
+    <p>
+        Medical Care Hospital provides quality healthcare with experienced
+        doctors, modern equipment, and 24/7 emergency services.
+    </p>
+
+    <br>
+
+    <button>Book Appointment</button>
+    <button>Learn More</button>
+
+</section>
+
+<section id="about">
+
+    <h2>About Us</h2>
+
+    <p>
+        Medical Care Hospital was established to provide affordable and
+        high-quality healthcare services. Our hospital is equipped with
+        modern technology and experienced doctors dedicated to providing
+        the best patient care.
+    </p>
+
+    <br>
+
+    <h3>Mission</h3>
+    <p>To provide compassionate, affordable and quality healthcare.</p>
+
+    <br>
+
+    <h3>Vision</h3>
+    <p>To become the most trusted healthcare provider.</p>
+
+</section>
+
+<section id="services">
+
+    <h2>Our Services</h2>
+
+    <table>
+
+        <tr>
+            <th>Service</th>
+            <th>Image</th>
+            <th>Description</th>
+        </tr>
+
+        <tr>
+            <td>General Checkup</td>
+            <td><img src="https://cdn-icons-png.flaticon.com/512/2966/2966485.png" width="80"></td>
+            <td>Routine health checkups for all age groups.</td>
+        </tr>
+
+        <tr>
+            <td>Cardiology</td>
+            <td><img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" width="80"></td>
+            <td>Specialized treatment for heart diseases.</td>
+        </tr>
+
+        <tr>
+            <td>Orthopedics</td>
+            <td><img src="https://cdn-icons-png.flaticon.com/512/2966/2966327.png" width="80"></td>
+            <td>Bone, joint and muscle care.</td>
+        </tr>
+
+        <tr>
+            <td>Pediatrics</td>
+            <td><img src="https://cdn-icons-png.flaticon.com/512/2785/2785819.png" width="80"></td>
+            <td>Healthcare services for children.</td>
+        </tr>
+
+        <tr>
+            <td>Emergency Care</td>
+            <td><img src="https://cdn-icons-png.flaticon.com/512/2967/2967350.png" width="80"></td>
+            <td>24/7 emergency medical support.</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section id="doctors">
+
+    <h2>Our Doctors</h2>
+
+    <table>
+
+        <tr>
+            <th>Doctor</th>
+            <th>Specialization</th>
+        </tr>
+
+        <tr>
+            <td>Dr. John</td>
+            <td>Cardiologist</td>
+        </tr>
+
+        <tr>
+            <td>Dr. Sarah</td>
+            <td>Pediatrician</td>
+        </tr>
+
+        <tr>
+            <td>Dr. David</td>
+            <td>Orthopedic Surgeon</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p><b>Address:</b> 123 Health Street, Chennai</p>
+    <p><b>Phone:</b> +91 9876543210</p>
+    <p><b>Email:</b> medicalcare@gmail.com</p>
+
+</section>
+
+<section id="appointment">
+
+    <h2>Book an Appointment</h2>
+
+    <form>
+
+        <table>
+
+            <tr>
+                <td>Full Name</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>Age</td>
+                <td><input type="number"></td>
+            </tr>
+
+            <tr>
+                <td>Date of Birth</td>
+                <td><input type="date"></td>
+            </tr>
+
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                    <input type="radio" name="gender"> Other
+                </td>
+            </tr>
+
+            <tr>
+                <td>Blood Group</td>
+                <td>
+                    <select>
+                        <option>Select</option>
+                        <option>A+</option>
+                        <option>A-</option>
+                        <option>B+</option>
+                        <option>B-</option>
+                        <option>AB+</option>
+                        <option>AB-</option>
+                        <option>O+</option>
+                        <option>O-</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Phone Number</td>
+                <td><input type="tel"></td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td><input type="email"></td>
+            </tr>
+
+            <tr>
+                <td>Department</td>
+                <td>
+                    <select>
+                        <option>General Medicine</option>
+                        <option>Cardiology</option>
+                        <option>Orthopedics</option>
+                        <option>Pediatrics</option>
+                        <option>Neurology</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Preferred Date</td>
+                <td><input type="date"></td>
+            </tr>
+
+            <tr>
+                <td>Preferred Time</td>
+                <td><input type="time"></td>
+            </tr>
+
+            <tr>
+                <td>Reason for Visit</td>
+                <td><textarea rows="4"></textarea></td>
+            </tr>
+
+            <tr>
+                <td>Existing Medical Conditions</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>Insurance Available</td>
+                <td><input type="checkbox"> Yes</td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="submit" value="Book Appointment">
+                    <input type="reset" value="Clear Form">
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Medical Care Hospital. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

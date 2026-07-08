@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medical Care Hospital - Book Appointment</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f8fb;
+            color:#333;
+        }
+
+        header{
+            background:#0d6efd;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        header h1{
+            margin-bottom:10px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            text-decoration:underline;
+        }
+
+        .container{
+            width:70%;
+            margin:30px auto;
+        }
+
+        .appointment-box{
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#0d6efd;
+            text-align:center;
+            margin-bottom:25px;
+        }
+
+        table{
+            width:100%;
+        }
+
+        td{
+            padding:12px;
+            vertical-align:top;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        input[type="date"],
+        input[type="time"],
+        input[type="email"],
+        input[type="tel"],
+        select,
+        textarea{
+            width:100%;
+            padding:10px;
+            border:1px solid #ccc;
+            border-radius:5px;
+            font-size:15px;
+        }
+
+        textarea{
+            resize:vertical;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"]{
+            width:auto;
+            margin-right:5px;
+        }
+
+        .buttons{
+            text-align:center;
+            margin-top:20px;
+        }
+
+        input[type="submit"],
+        input[type="reset"]{
+            background:#0d6efd;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            margin:5px;
+            border-radius:5px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        input[type="submit"]:hover,
+        input[type="reset"]:hover{
+            background:#084298;
+        }
+
+        footer{
+            background:#0d6efd;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:30px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>MEDICAL CARE HOSPITAL</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="contact.html">Contact</a>
+        <a href="appointment.html">Appointment</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+</header>
+
+<div class="container">
+
+<div class="appointment-box">
+
+<h2>Book an Appointment</h2>
+
+<form>
+
+<table>
+
+<tr>
+    <td>Full Name</td>
+    <td><input type="text" name="name" required></td>
+</tr>
+
+<tr>
+    <td>Age</td>
+    <td><input type="number" name="age" required></td>
+</tr>
+
+<tr>
+    <td>Date of Birth</td>
+    <td><input type="date" name="dob"></td>
+</tr>
+
+<tr>
+    <td>Gender</td>
+    <td>
+        <input type="radio" name="gender"> Male
+        &nbsp;&nbsp;
+        <input type="radio" name="gender"> Female
+        &nbsp;&nbsp;
+        <input type="radio" name="gender"> Other
+    </td>
+</tr>
+
+<tr>
+    <td>Blood Group</td>
+    <td>
+        <select>
+            <option>Select</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Phone Number</td>
+    <td><input type="tel"></td>
+</tr>
+
+<tr>
+    <td>Email</td>
+    <td><input type="email"></td>
+</tr>
+
+<tr>
+    <td>Department</td>
+    <td>
+        <select>
+            <option>General Medicine</option>
+            <option>Cardiology</option>
+            <option>Orthopedics</option>
+            <option>Pediatrics</option>
+            <option>Neurology</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Preferred Date</td>
+    <td><input type="date"></td>
+</tr>
+
+<tr>
+    <td>Preferred Time</td>
+    <td><input type="time"></td>
+</tr>
+
+<tr>
+    <td>Reason for Visit</td>
+    <td>
+        <textarea rows="4"></textarea>
+    </td>
+</tr>
+
+<tr>
+    <td>Existing Medical Conditions</td>
+    <td><input type="text"></td>
+</tr>
+
+<tr>
+    <td>Insurance Available</td>
+    <td>
+        <input type="checkbox"> Yes
+    </td>
+</tr>
+
+</table>
+
+<div class="buttons">
+    <input type="submit" value="Book Appointment">
+    <input type="reset" value="Clear Form">
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Medical Care Hospital. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
